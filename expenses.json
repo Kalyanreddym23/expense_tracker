@@ -1,0 +1,32 @@
+[
+    {
+        "title": "KA",
+        "amount": 200.0,
+        "category": "FOOD"
+    },
+    {
+        "title": "mandi",
+        "amount": 395.0,
+        "category": "food"
+    },
+    {
+        "title": "ka",
+        "amount": 200.0,
+        "category": "bike repair"
+    },
+    {
+        "title": "masala tea",
+        "amount": 20.0,
+        "category": "drinks"
+    },
+    {
+        "title": "ka",
+        "amount": -21.0,
+        "category": "food"
+    },
+    {
+        "title": "ka",
+        "amount": -21.0,
+        "category": "dsaa"
+    }
+]

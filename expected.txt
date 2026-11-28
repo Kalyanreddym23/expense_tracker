@@ -1,0 +1,15 @@
+===== EXPENSE TRACKER =====
+
+1. Add Expense
+2. List Expenses
+3. Filter Expenses
+4. Delete Expense
+5. Exit
+
+Choose an option: 1
+
+Enter title: Lunch
+Enter amount: 150
+Enter category: Food
+
+Expense added successfully!
