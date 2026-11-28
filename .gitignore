@@ -1,0 +1,18 @@
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Temporary files
+tempCodeRunnerFile.py
+*.lnk
+
+# Environment secrets
+.env
+
+# Editor settings
+.vscode/
